@@ -4,25 +4,25 @@
 class Corectl < Formula
   desc "Command-line client for Core Platform"
   homepage "https://coreplatform.io"
-  version "0.0.62"
+  version "0.0.63"
   version_scheme 1
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://ghcr.io/v2/coreeng/corectl/blobs/sha256:a9c834a689ed627ba818b63da3fe84ad4b4a854bfca5afc54638ba46e699fc4b"
-      sha256 "a9c834a689ed627ba818b63da3fe84ad4b4a854bfca5afc54638ba46e699fc4b"
+      url "https://ghcr.io/v2/coreeng/corectl/blobs/sha256:f07b495ac21ec750fc9b108a6ef28fca1aa91d305d65442cb54cbbb44f19ab8b"
+      sha256 "f07b495ac21ec750fc9b108a6ef28fca1aa91d305d65442cb54cbbb44f19ab8b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://ghcr.io/v2/coreeng/corectl/blobs/sha256:cfbeb17653673997fda2c9e4f14524434a431f25cb672926b42f4d6ffb476e2e"
-      sha256 "cfbeb17653673997fda2c9e4f14524434a431f25cb672926b42f4d6ffb476e2e"
+      url "https://ghcr.io/v2/coreeng/corectl/blobs/sha256:f194c46eb6ab13ba30e08c01709a654936aca4338f91f4e3dfa444f3738f79e2"
+      sha256 "f194c46eb6ab13ba30e08c01709a654936aca4338f91f4e3dfa444f3738f79e2"
     end
     on_intel do
-      url "https://ghcr.io/v2/coreeng/corectl/blobs/sha256:d08255247099cc646f64d023ab8b319316011fa7586fa0835bb4353e479a24a3"
-      sha256 "d08255247099cc646f64d023ab8b319316011fa7586fa0835bb4353e479a24a3"
+      url "https://ghcr.io/v2/coreeng/corectl/blobs/sha256:54e305c8a0c729ddb0847b6b9fdc52abc93fc03e051ce393725ac95561c43b9a"
+      sha256 "54e305c8a0c729ddb0847b6b9fdc52abc93fc03e051ce393725ac95561c43b9a"
     end
   end
 
